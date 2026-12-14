@@ -21,7 +21,7 @@ No backend. No accounts. No tracking. No build step. It's a static site you can 
 | **Email Header Analyzer** | Delivery-path reconstruction with per-hop delays, SPF/DKIM/DMARC verdicts, and phishing red flags (Reply-To / Return-Path mismatches, failed authentication, forged timestamps). |
 | **Crypto & Decode** | Hash generator (MD5/SHA-1/256/384/512), hash identifier, Base64/Hex/URL/Binary/HTML/ROT13 transforms, IOC defang/refang, a JWT decoder and a timestamp converter. |
 | **Dork Builder** | Visual advanced-search query builder plus 20 ready-made recon templates, runnable on Google, Bing, DuckDuckGo, Yandex and Brave. |
-| **Tool Directory** | 157 curated OSINT resources in 19 categories, with search and favourites. |
+| **Tool Directory** | 158 curated OSINT resources in 19 categories, with search and favourites. |
 | **Remove My Data** | A guided privacy cleanup: search yourself, opt out of 17 data brokers with a progress checklist, remove search-engine results, delete old accounts, and generate legal deletion-request letters (GDPR, UK GDPR, CCPA/CPRA, India DPDP Act) ready to email. Everything stays in your browser. |
 | **System Status** | Live health and latency of every upstream data source, plus session cache statistics. |
 | **Case Notebook** | Click "＋ Case" anywhere to collect indicators, annotate them, and export to Markdown, JSON or CSV. |

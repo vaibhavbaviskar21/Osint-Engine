@@ -14,6 +14,7 @@ const RAW = {
     ['SearXNG instances', 'https://searx.space', 'Directory of public meta-search instances.'],
   ],
   'Username & People': [
+    ['UserSearch', 'https://usersearch.com/', 'Username, email and phone research through public sources and integrated premium data in one platform. Some username searches need no account; full access requires an account and premium data is paid.', 'acct'],
     ['WhatsMyName', 'https://whatsmyname.app', 'Checks a username across hundreds of sites.'],
     ['Sherlock', 'https://github.com/sherlock-project/sherlock', 'Hunt usernames across social networks.', 'cli'],
     ['Maigret', 'https://github.com/soxoj/maigret', 'Collects a dossier from a username across 3000+ sites.', 'cli'],
